@@ -1,0 +1,13 @@
+db/
+incremental_db/
+ppt_png_new/
+*.rpt
+*.summary
+*.smsg
+*.jdi
+*.sof
+*.done
+*.qws
+*.pin
+*.cdf
+PLLJ_PLLSPE_INFO.txt
